@@ -5,4 +5,4 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/custom_tapas.mk
+    $(LOCAL_DIR)/shinkai_tapas.mk
