@@ -28,5 +28,6 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     DeviceProduct=tapas
 
 # Shinkai
-SHINKAI_MAINTAINER := YuiMiku
+SHINKAI_MAINTAINER := KamiinarappCI×YuiMiku
+SHINKAI_MAINTAINER_URL := https://t.me/kamiinarapp
 WITH_GMS := true
